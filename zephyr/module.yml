@@ -1,3 +1,5 @@
+name: zmk-config-corne-oled
 build:
+  cmake: .
   settings:
     board_root: .
